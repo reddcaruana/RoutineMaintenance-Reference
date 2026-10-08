@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="false">
+    <Style src="Terminals/Terminal.uss" />
+    <Style src="Session.uss" />
+    <ui:VisualElement name="PauseScreen" class="terminal session" style="background-color: rgba(1, 7, 6, 0.8);">
+        <ui:VisualElement class="console" style="width: 480px;">
+            <ui:VisualElement class="bar">
+                <ui:Label class="stretch" text="ORBIT OS   /   SHIFT CONTROL" />
+                <ui:Label text="SYS  3.1" />
+            </ui:VisualElement>
+            <ui:VisualElement class="content">
+                <ui:Label class="command" text="C:\ORBIT&gt; PAUSE" />
+                <ui:VisualElement class="masthead" style="margin-top: 12px;">
+                    <ui:Label class="headline" text="PAUSED" style="font-size: 58px;" />
+                    <ui:VisualElement picking-mode="Ignore" style="width: 44px; height: 44px; border-left-width: 15px; border-right-width: 15px; border-color: #69ef98;" />
+                </ui:VisualElement>
+                <ui:VisualElement style="gap: 10px;">
+                    <ui:Button name="ResumeGame" text="[ RESUME ]" class="primary" style="margin-left: 0;" />
+                    <ui:Button name="SaveGame" text="[ SAVE PROGRESS ]" style="margin-left: 0;" />
+                    <ui:Button name="ReturnToTitle" text="[ QUIT TO TITLE ]" style="margin-left: 0;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="footer">
+                <ui:Label name="SaveStatus" class="stretch" text="&gt; AWAITING INPUT _" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

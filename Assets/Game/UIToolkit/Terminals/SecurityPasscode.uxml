@@ -1,0 +1,22 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="false">
+    <Style src="Terminal.uss" />
+    <ui:VisualElement name="Terminal" class="terminal">
+        <ui:VisualElement class="console">
+            <ui:VisualElement class="bar">
+                <ui:Label class="stretch" text="ORBIT OS   /   SECURITY  /  05" />
+                <ui:Label text="SYS  3.1" />
+            </ui:VisualElement>
+            <ui:VisualElement class="content">
+                <ui:Label class="command" text="C:\SEC&gt; EXITCODE /SHOW" />
+                <ui:Label class="heading" text="North exit   /   Maintenance bay" />
+                <ui:Label class="caption" text="CURRENT PASSCODE" />
+                <ui:Label name="Passcode" class="code" text="0427" />
+                <ui:Label class="centred" text="Enter all four digits at the panel beside the north door." />
+            </ui:VisualElement>
+            <ui:VisualElement class="footer">
+                <ui:Label class="stretch" text="ACCESS REGISTER   /   CURRENT SHIFT" />
+                <ui:Button name="Close" text="[ CLOSE ]" class="close" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

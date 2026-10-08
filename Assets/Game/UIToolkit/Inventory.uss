@@ -1,0 +1,30 @@
+#Inventory {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #04130f;
+    border-width: 2px;
+    border-color: #69ef98;
+    -unity-font-definition: initial;
+    -unity-font: url("project://database/Packages/com.unity.collab-proxy/Editor/Assets/Fonts/Cascadia.ttf?fileID=12800000&guid=9229ae5dbc38f488d921156ff75869e9&type=3#Cascadia");
+}
+
+#Inventory > .unity-label {
+    margin: 0;
+    padding: 8px 20px;
+    background-color: #69ef98;
+    color: #04130f;
+    font-size: 17px;
+    -unity-font-style: bold;
+}
+
+#InventoryContents {
+    flex-direction: row;
+    gap: 16px;
+    padding: 16px 20px;
+}
+
+.inventory__image {
+    width: 64px;
+    height: 64px;
+}

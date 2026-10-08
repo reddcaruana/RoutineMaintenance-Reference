@@ -1,0 +1,107 @@
+.terminal.session {
+    background-color: #010806;
+}
+
+.session .console {
+    width: 900px;
+}
+
+.session .content {
+    padding: 26px 36px;
+}
+
+.session .masthead {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 24px 0;
+}
+
+.session .headline {
+    font-size: 74px;
+    -unity-font-style: bold;
+    color: #69ef98;
+    white-space: nowrap;
+    letter-spacing: 2px;
+}
+
+.session .first {
+    color: #e1ffea;
+    margin-bottom: -16px;
+}
+
+.session .stamp {
+    width: 140px;
+    height: 140px;
+    margin-right: 12px;
+    background-color: #69ef98;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.session .shutter {
+    width: 88px;
+    height: 52px;
+    background-color: #04130f;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.session .slot {
+    width: 16px;
+    height: 36px;
+    margin-right: 12px;
+    background-color: #69ef98;
+}
+
+.session .sticker {
+    background-color: #04130f;
+    width: 108px;
+    height: 66px;
+    padding: 6px 12px;
+    justify-content: space-evenly;
+}
+
+.session .rule {
+    height: 4px;
+    background-color: #69ef98;
+}
+
+.session .tick {
+    width: 78px;
+    height: 42px;
+    border-left-width: 14px;
+    border-bottom-width: 14px;
+    border-color: #04130f;
+    rotate: -45deg;
+    margin-top: 40px;
+}
+
+.session .brief {
+    border-top-width: 1px;
+    border-top-color: #30674c;
+    padding-top: 20px;
+    font-size: 21px;
+}
+
+.session .status {
+    color: #ffce75;
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+.session .footer {
+    padding: 16px 24px 16px 36px;
+}
+
+.session .unity-button {
+    padding: 9px 16px;
+    margin-left: 12px;
+    border-width: 1px;
+    border-color: #397d59;
+}
+
+.session .primary {
+    border-color: #69ef98;
+    background-color: #0c291f;
+}

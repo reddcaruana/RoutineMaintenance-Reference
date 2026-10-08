@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="false" authoring-id="-922424308">
+    <Style src="project://database/Assets/Game/UIToolkit/Inventory.uss?fileID=7433441132597879392&amp;guid=b47b45ee2dd0f4cceac71f6be8233457&amp;type=3#Inventory"/>
+    <ui:VisualElement name="Inventory" style="flex-grow: 1;">
+        <ui:Label text="Checklist"/>
+        <ui:VisualElement name="InventoryContents" class="inventory__item-container" style="flex-grow: 1;"/>
+    </ui:VisualElement>
+</ui:UXML>

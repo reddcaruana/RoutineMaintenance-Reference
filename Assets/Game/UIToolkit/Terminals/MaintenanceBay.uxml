@@ -1,0 +1,52 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="false">
+    <ui:Template name="Fault" src="MotherboardFault.uxml" />
+    <Style src="Terminal.uss" />
+    <ui:VisualElement name="Terminal" class="terminal">
+        <ui:VisualElement class="console">
+            <ui:VisualElement class="bar">
+                <ui:Label class="stretch" text="ORBIT OS   /   MAINTENANCE  /  02" />
+                <ui:Label text="SYS  3.1" />
+            </ui:VisualElement>
+            <ui:VisualElement class="content">
+                <ui:Label class="command" text="C:\BAY&gt; STATUS /ALL" />
+                <ui:Label class="heading" text="Equipment status" />
+                <ui:VisualElement class="line reading">
+                    <ui:Label class="stretch" text="UNIT" />
+                    <ui:Label class="metric" text="READING" />
+                    <ui:Label class="result" text="STATE" />
+                </ui:VisualElement>
+                <ui:VisualElement class="line reading">
+                    <ui:Label class="stretch" text="Coolant pump A" />
+                    <ui:Label class="metric" text="42 L/min" />
+                    <ui:Label class="result" text="ONLINE" />
+                </ui:VisualElement>
+                <ui:VisualElement class="line reading">
+                    <ui:Label class="stretch" text="Air compressor" />
+                    <ui:Label class="metric" text="6.2 bar" />
+                    <ui:Label class="result" text="ONLINE" />
+                </ui:VisualElement>
+                <ui:VisualElement class="line reading">
+                    <ui:Label class="stretch" text="Backup battery" />
+                    <ui:Label class="metric" text="98%" />
+                    <ui:Label class="result" text="READY" />
+                </ui:VisualElement>
+                <ui:VisualElement class="line reading">
+                    <ui:Label class="stretch" text="Service lift" />
+                    <ui:Label class="metric" text="0 kg" />
+                    <ui:Label class="result" text="IDLE" />
+                </ui:VisualElement>
+                <ui:VisualElement class="line reading">
+                    <ui:Label class="stretch" text="Extractor fan" />
+                    <ui:Label class="metric" text="1,240 rpm" />
+                    <ui:Label class="result" text="ONLINE" />
+                </ui:VisualElement>
+                <ui:Label class="note" text="All readings within operating limits." />
+            </ui:VisualElement>
+            <ui:VisualElement class="footer">
+                <ui:Label class="stretch" text="LOCAL SNAPSHOT   /   06:00" />
+                <ui:Button name="Close" text="[ CLOSE ]" class="close" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Instance template="Fault" name="Fault" style="display: none; position: absolute; left: 0; right: 0; top: 0; bottom: 0;" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,25 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="false">
+    <Style src="Terminal.uss" />
+    <ui:VisualElement name="Terminal" class="terminal">
+        <ui:VisualElement class="console">
+            <ui:VisualElement class="bar">
+                <ui:Label class="stretch" text="ORBIT OS   /   SECURITY  /  03" />
+                <ui:Label text="SYS  3.1" />
+            </ui:VisualElement>
+            <ui:VisualElement class="content">
+                <ui:Label class="command" text="C:\MAIL&gt; THREAD 018" />
+                <ui:Label class="heading" text="RE: RE: The good chair" />
+                <ui:Label class="sender" text="08:12   MIRA  &gt;  LEN" />
+                <ui:Label class="message" text="Please stop taking the chair from my desk. I set it to the right height yesterday." />
+                <ui:Label class="sender" text="08:16   LEN  &gt;  MIRA" />
+                <ui:Label class="message" text="They’re identical. I checked the serial numbers." />
+                <ui:Label class="sender" text="08:18   MIRA  &gt;  LEN" />
+                <ui:Label class="message" text="Then you know which one to put back." />
+            </ui:VisualElement>
+            <ui:VisualElement class="footer">
+                <ui:Label class="stretch" text="INBOX   /   3 MESSAGES" />
+                <ui:Button name="Close" text="[ CLOSE ]" class="close" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

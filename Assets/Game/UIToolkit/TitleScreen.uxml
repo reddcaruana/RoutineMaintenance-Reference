@@ -1,0 +1,29 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="false">
+    <Style src="project://database/Assets/Game/UIToolkit/Terminals/Terminal.uss?fileID=7433441132597879392&amp;guid=0e911a8311a540e8aedcdb3a4fe0eb15&amp;type=3#Terminal"/>
+    <Style src="project://database/Assets/Game/UIToolkit/Session.uss?fileID=7433441132597879392&amp;guid=37b5f8a24c4408b458f2add38870d82a&amp;type=3#Session"/>
+    <ui:VisualElement name="TitleScreen" class="terminal session">
+        <ui:VisualElement class="console">
+            <ui:VisualElement class="bar">
+                <ui:Label text="ORBIT OS   /   SHIFT CONTROL" class="stretch"/>
+                <ui:Label text="SYS  3.1"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="content">
+                <ui:Label text="C:\ORBIT&gt; MAINT.EXE" class="command"/>
+                <ui:VisualElement class="masthead">
+                    <ui:VisualElement>
+                        <ui:Label text="ROUTINE" class="headline first"/>
+                        <ui:Label text="MAINTENANCE" class="headline"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label name="Message" text="Search the facility and collect every item on your checklist." class="brief"/>
+                <ui:Label name="Details" text="WASD / ARROWS   Move        E   Interact" class="status"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="footer">
+                <ui:Label text="&gt; SYSTEM READY _" class="stretch"/>
+                <ui:Button name="StartGame" text="[ START GAME ]" class="primary"/>
+                <ui:Button name="ContinueGame" text="[ CONTINUE ]"/>
+                <ui:Button name="QuitGame" text="[ QUIT ]"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

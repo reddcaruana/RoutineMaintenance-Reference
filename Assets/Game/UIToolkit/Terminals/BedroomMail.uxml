@@ -1,0 +1,31 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="false">
+    <Style src="Terminal.uss" />
+    <ui:VisualElement name="Terminal" class="terminal">
+        <ui:VisualElement class="console">
+            <ui:VisualElement class="bar">
+                <ui:Label class="stretch" text="ORBIT OS   /   QUARTERS  /  01" />
+                <ui:Label text="SYS  3.1" />
+            </ui:VisualElement>
+            <ui:VisualElement class="content">
+                <ui:Label class="command" text="C:\MAIL&gt; READ 001" />
+                <ui:Label class="heading" text="Sorry we missed you!" />
+                <ui:VisualElement class="line ">
+                    <ui:Label class="field" text="FROM" />
+                    <ui:Label class="value" text="Space-DHL  /  Automated Dispatch" />
+                </ui:VisualElement>
+                <ui:VisualElement class="line ">
+                    <ui:Label class="field" text="TO" />
+                    <ui:Label class="value" text="Resident, Quarters 01" />
+                </ui:VisualElement>
+                <ui:Label class="para" text="We tried to deliver your parcel at 03:14. Unfortunately, nobody answered the outer airlock." />
+                <ui:Label class="para" text="We’ll try again on another day, at a time convenient for us." />
+                <ui:Label class="para" text="Please remain available between 00:00 and 23:59." />
+                <ui:Label class="note" text="This mailbox is unattended. So was your airlock." />
+            </ui:VisualElement>
+            <ui:VisualElement class="footer">
+                <ui:Label class="stretch" text="INBOX   /   1 OF 1" />
+                <ui:Button name="Close" text="[ CLOSE ]" class="close" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

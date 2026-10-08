@@ -1,0 +1,115 @@
+﻿.terminal {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(1, 7, 6, 0.88);
+    -unity-font-definition: initial;
+    -unity-font: url("project://database/Packages/com.unity.collab-proxy/Editor/Assets/Fonts/Cascadia.ttf?fileID=12800000&guid=9229ae5dbc38f488d921156ff75869e9&type=3#Cascadia");
+    color: #b6ffcc;
+    font-size: 19px;
+}
+.terminal .unity-label {
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+}
+.terminal .console {
+    width: 824px;
+    max-width: 95%;
+    background-color: #04130f;
+    border-width: 2px;
+    border-color: #69ef98;
+}
+.terminal .bar, .terminal .line, .terminal .footer, .terminal .keyrow {
+    flex-direction: row;
+    align-items: center;
+}
+.terminal .stretch { flex-grow: 1; }
+.terminal .bar {
+    background-color: #69ef98;
+    padding: 8px 20px;
+    color: #04130f;
+    font-size: 17px;
+    -unity-font-style: bold;
+}
+.terminal .content { padding: 22px 30px 26px 30px; }
+.terminal .command, .terminal .field, .terminal .footer {
+    color: #80c99f;
+    font-size: 17px;
+}
+.terminal .heading {
+    color: #e1ffea;
+    font-size: 27px;
+    -unity-font-style: bold;
+    margin-top: 9px;
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+    border-bottom-width: 1px;
+    border-bottom-color: #30674c;
+}
+.terminal .line { min-height: 28px; }
+.terminal .field { width: 114px; }
+.terminal .para { margin-top: 18px; }
+.terminal .note { margin-top: 23px; color: #ffce75; }
+.terminal .sender { color: #69ef98; margin-top: 12px; font-size: 17px; }
+.terminal .message { margin: 5px 0 11px 0; }
+.terminal .reading {
+    padding: 8px 0;
+    border-bottom-width: 1px;
+    border-bottom-color: #183e31;
+}
+.terminal .metric { width: 210px; }
+.terminal .result { width: 106px; color: #69ef98; -unity-text-align: middle-right; }
+.terminal .footer {
+    border-top-width: 1px;
+    border-top-color: #30674c;
+    padding: 8px 18px 8px 30px;
+}
+.terminal .unity-button {
+    margin: 0;
+    padding: 5px 12px;
+    background-image: none;
+    background-color: #04130f;
+    border-radius: 0;
+    border-width: 0;
+    color: #69ef98;
+    font-size: 18px;
+}
+.terminal .caption, .terminal .code, .terminal .centred,
+.terminal .digits, .terminal .feedback { -unity-text-align: middle-center; }
+.terminal .caption { margin-top: 30px; letter-spacing: 3px; }
+.terminal .code { color: #69ef98; font-size: 82px; letter-spacing: 14px; margin: 8px 0 24px 0; }
+.terminal .centred { margin-bottom: 22px; }
+.terminal.fault { background-color: #020907; }
+.terminal .error { color: #ffbf64; font-size: 30px; letter-spacing: 2px; }
+.terminal .keypad { width: 482px; }
+.terminal .digits {
+    color: #69ef98;
+    background-color: #010805;
+    padding: 4px 0 10px 0;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+.terminal .keyrow { justify-content: space-between; margin-top: 8px; }
+.terminal .key {
+    width: 32%;
+    height: 48px;
+    border-width: 1px;
+    border-color: #397d59;
+    background-color: #0c291f;
+    font-size: 21px;
+}
+.terminal #Clear { color: #ffce75; }
+.terminal #Enter { border-color: #69ef98; }
+.terminal .unity-button:hover, .terminal .unity-button:focus,
+.terminal #Enter:hover, .terminal #Clear:hover, .terminal #Clear:focus {
+    color: #04130f;
+    background-color: #69ef98;
+}
+.terminal .unity-button:active { background-color: #e1ffea; }
+.terminal .feedback { margin-top: 14px; font-size: 17px; }
+.terminal .denied { color: #ffbf64; }

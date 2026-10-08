@@ -1,0 +1,41 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="false">
+    <Style src="Terminal.uss" />
+    <ui:VisualElement name="Terminal" class="terminal">
+        <ui:VisualElement class="console keypad">
+            <ui:VisualElement class="bar">
+                <ui:Label class="stretch" text="ORBIT OS   /   EXIT  /  06" />
+                <ui:Label text="SYS  3.1" />
+            </ui:VisualElement>
+            <ui:VisualElement class="content">
+                <ui:Label class="command" text="C:\SEC&gt; UNLOCK NORTH" />
+                <ui:Label class="heading" text="Enter passcode" />
+                <ui:Label name="Digits" class="digits" text="_ _ _ _" />
+                <ui:VisualElement class="keyrow">
+                    <ui:Button class="key" name="Digit1" text="1" />
+                    <ui:Button class="key" name="Digit2" text="2" />
+                    <ui:Button class="key" name="Digit3" text="3" />
+                </ui:VisualElement>
+                <ui:VisualElement class="keyrow">
+                    <ui:Button class="key" name="Digit4" text="4" />
+                    <ui:Button class="key" name="Digit5" text="5" />
+                    <ui:Button class="key" name="Digit6" text="6" />
+                </ui:VisualElement>
+                <ui:VisualElement class="keyrow">
+                    <ui:Button class="key" name="Digit7" text="7" />
+                    <ui:Button class="key" name="Digit8" text="8" />
+                    <ui:Button class="key" name="Digit9" text="9" />
+                </ui:VisualElement>
+                <ui:VisualElement class="keyrow">
+                    <ui:Button class="key" name="Clear" text="CLEAR" />
+                    <ui:Button class="key" name="Digit0" text="0" />
+                    <ui:Button class="key" name="Enter" text="ENTER" />
+                </ui:VisualElement>
+                <ui:Label name="Feedback" class="feedback" text="Awaiting input" />
+            </ui:VisualElement>
+            <ui:VisualElement class="footer">
+                <ui:Label class="stretch" text="NORTH DOOR" />
+                <ui:Button name="Close" text="[ CLOSE ]" class="close" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

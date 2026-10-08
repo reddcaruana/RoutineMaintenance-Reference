@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="false">
+    <Style src="project://database/Assets/Game/UIToolkit/Terminals/Terminal.uss?fileID=7433441132597879392&amp;guid=0e911a8311a540e8aedcdb3a4fe0eb15&amp;type=3#Terminal"/>
+    <ui:VisualElement name="FaultScreen" class="terminal">
+        <ui:VisualElement class="console">
+            <ui:VisualElement class="bar">
+                <ui:Label text="ORBIT OS   /   MAINTENANCE  /  02" class="stretch"/>
+                <ui:Label text="SYS  3.1"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="content">
+                <ui:Label text="C:\BAY&gt; STATUS /ALL" class="command"/>
+                <ui:Label text="Equipment status" class="heading"/>
+                <ui:Label name="FaultMessage" text="NO MOTHERBOARD DETECTED" class="error"/>
+                <ui:Label text="System is unavailable." class="para"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="footer">
+                <ui:Label text="SYSTEM FAULT   /   OFFLINE" class="stretch"/>
+                <ui:Button name="Repair" text="[ REPAIR ]" class="close"/>
+                <ui:Button name="Close" text="[ CLOSE ]" class="close"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
